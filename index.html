@@ -194,22 +194,22 @@ tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--olive)}
   <main class="wrap">
     <section id="overview" class="kpis" aria-label="Key figures for the selected crop and year">
       <div class="kpi">
-        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg><span>Area</span></div>
+        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg><span>Harvested area (feddans)</span></div>
         <div class="v" id="kArea">–</div>
         <div class="ft" id="fArea"></div>
       </div>
       <div class="kpi">
-        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-1.6 9.2A2 2 0 0 1 16.4 21H7.6a2 2 0 0 1-2-1.8z"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Production</span></div>
+        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-1.6 9.2A2 2 0 0 1 16.4 21H7.6a2 2 0 0 1-2-1.8z"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>National production (tonnes)</span></div>
         <div class="v" id="kProd">–</div>
         <div class="ft" id="fProd"></div>
       </div>
       <div class="kpi">
-        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg><span>Yield</span></div>
+        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg><span>Crop yield (tonnes / feddan)</span></div>
         <div class="v" id="kYield">–</div>
         <div class="ft" id="fYield"></div>
       </div>
       <div class="kpi">
-        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg><span>Blue water</span></div>
+        <div class="hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg><span>Blue water intensity (m³ / tonne)</span></div>
         <div class="v" id="kBlue">–</div>
         <div class="ft" id="fBlue"></div>
       </div>
@@ -217,7 +217,7 @@ tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--olive)}
 
     <div class="grid">
       <section id="map" class="card s7">
-        <div class="hd"><h2>Governorate map</h2><div class="sub" id="mapSub">area by governorate</div></div>
+        <div class="hd"><h2>Which governorates grow the most?</h2><div class="sub" id="mapSub">area by governorate</div></div>
         <div class="ag-mapwrap"><svg id="ag-map" role="img" aria-label="Egypt map shaded by crop area or production per governorate"></svg><div id="ag-tip"></div></div>
         <div class="maprow">
           <div class="legend" id="ag-legend"></div>
@@ -232,25 +232,25 @@ tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--olive)}
       </section>
 
       <section id="trend" class="card s5">
-        <div class="hd"><h2>National production</h2><div class="sub" id="trendSub">2015 to 2023</div></div>
+        <div class="hd"><h2>How has national production changed over time?</h2><div class="sub" id="trendSub">2015 to 2023</div></div>
         <div class="chart h-trend" id="cTrend"></div>
         <div class="note" id="trendNote"></div>
       </section>
 
       <section id="water" class="card s5">
-        <div class="hd"><h2>Blue water per tonne</h2><div class="sub">cubic metres, 2022 method</div></div>
+        <div class="hd"><h2>How much irrigation water does each tonne require?</h2><div class="sub">cubic metres, 2022 method</div></div>
         <div class="chart h-water" id="cWater"></div>
         <div class="note" id="waterNote"></div>
       </section>
 
       <section id="prices" class="card s7">
-        <div class="hd"><h2>Farm-gate price</h2><div class="sub">EGP per tonne, nominal</div></div>
+        <div class="hd"><h2>How have nominal farm-gate prices moved?</h2><div class="sub">EGP per tonne, nominal</div></div>
         <div class="chart h-price" id="cPrice"></div>
         <div class="note">Nominal prices, not deflated: the long rise includes inflation. The 2022 value is checked against the 2019 to 2021 median before it feeds the value-per-water figures.</div>
       </section>
 
       <section id="crops" class="card s12">
-        <div class="hd"><h2>All crops, 2022</h2><div class="sub">click a row to switch the page to that crop</div></div>
+        <div class="hd"><h2>How do all 15 crops compare on land, water, and value?</h2><div class="sub">click a row to switch the page to that crop</div></div>
         <div class="tblwrap" tabindex="0" role="region" aria-label="All crops table, scrolls sideways on small screens">
           <table>
             <caption class="sr">Area, production, yield, farm-gate price, revenue per feddan and blue-water productivity for 15 crops in 2022.</caption>
